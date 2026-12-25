@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">TakNone — Software Developer and Open-Source Builder</title>
+  <desc id="desc">A dark technical banner with cyan and violet gradients, abstract network lines, and the TakNone wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset="0.55" stop-color="#101a2b"/>
+      <stop offset="1" stop-color="#17112b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#51e0d0"/>
+      <stop offset="0.52" stop-color="#6ca9ff"/>
+      <stop offset="1" stop-color="#b38cff"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(240 60) rotate(90) scale(260 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1fb9b2" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#1fb9b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(1110 255) rotate(-170) scale(280 420)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9165e8" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#9165e8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9bb4d5" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glowA)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#glowB)"/>
+  <path d="M0 260C180 205 250 318 430 260S700 165 860 230s245 38 420-40" fill="none" stroke="url(#accent)" stroke-opacity=".18" stroke-width="2"/>
+  <path d="M700 0L930 320M835 0L1065 320M970 0L1200 320" stroke="#a5b9df" stroke-opacity=".08" stroke-width="1"/>
+  <circle cx="1010" cy="160" r="115" fill="none" stroke="url(#accent)" stroke-opacity=".22" stroke-width="1.5"/>
+  <circle cx="1010" cy="160" r="82" fill="none" stroke="#a9b9ee" stroke-opacity=".17" stroke-width="1" stroke-dasharray="4 9"/>
+  <circle cx="1010" cy="160" r="48" fill="#101a2b" fill-opacity=".45" stroke="url(#accent)" stroke-opacity=".55" stroke-width="1.5"/>
+  <circle cx="1010" cy="160" r="8" fill="#6de2d1" filter="url(#blur)"/>
+  <circle cx="1010" cy="160" r="4" fill="#8df2e1"/>
+  <circle cx="905" cy="94" r="4" fill="#67d9cb"/>
+  <circle cx="1105" cy="228" r="4" fill="#b38cff"/>
+  <circle cx="1134" cy="94" r="3" fill="#83b7ff"/>
+  <path d="M905 94L1010 160L1105 228M1010 160L1134 94" fill="none" stroke="url(#accent)" stroke-opacity=".35" stroke-width="1.5"/>
+  <rect x="78" y="67" width="7" height="7" rx="2" fill="#63e0d1"/>
+  <text x="101" y="75" fill="#9eb6d6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" letter-spacing="3.2">SOFTWARE  /  OPEN SOURCE</text>
+  <text x="76" y="163" fill="#f1f6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="76" font-weight="750" letter-spacing="-2">TAKNONE</text>
+  <rect x="80" y="190" width="82" height="4" rx="2" fill="url(#accent)"/>
+  <text x="80" y="232" fill="#c2cee1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="400">Building runtimes, tools &amp; networked software.</text>
+  <text x="80" y="276" fill="#7185a3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="2.6">PHP  ·  RUST  ·  SYSTEMS  ·  ASYNC I/O</text>
+  <path d="M0 319H1280" stroke="url(#accent)" stroke-width="2" stroke-opacity=".75"/>
+</svg>
